@@ -1,0 +1,144 @@
+{
+  "copied_assets": [
+    {
+      "character_no": "01",
+      "character_id": "morita_rina",
+      "character_name": "Morita Rina",
+      "character_name_cn": "森田理奈",
+      "purpose": "character_sprite",
+      "source_path": "D:\\Code\\python\\ADHDreader\\f3cb6c86-3e3e-484f-b965-a48973b0fcc4.png",
+      "documented_source_path": "/mnt/data/ghostwriter_images/generated/a_full_body_anime_style_character_illustration_on_1_batch_1.png",
+      "copied_path": "D:/Code/python/ADHDreader/assets/characters/sprites/01_morita_rina_bookstore_student.png",
+      "suspected_fake_transparency": true
+    },
+    {
+      "character_no": "02",
+      "character_id": "enomoto_chihiro",
+      "character_name": "Enomoto Chihiro",
+      "character_name_cn": "榎本千寻",
+      "purpose": "character_sprite",
+      "source_path": "D:\\Code\\python\\ADHDreader\\57e89111-33bd-483d-9c81-7da83ddc734f.png",
+      "documented_source_path": "/mnt/data/ghostwriter_images/generated/a_clean_anime_style_full_body_character_illustrati_2_batch_2.png",
+      "copied_path": "D:/Code/python/ADHDreader/assets/characters/sprites/02_enomoto_chihiro_practical_magic.png",
+      "suspected_fake_transparency": true
+    },
+    {
+      "character_no": "03",
+      "character_id": "elena_klein",
+      "character_name": "Elena Klein",
+      "character_name_cn": "Elena Klein",
+      "purpose": "character_sprite",
+      "source_path": "D:\\Code\\python\\ADHDreader\\95124b78-7138-405e-a104-416bfa0047ad.png",
+      "documented_source_path": "/mnt/data/ghostwriter_images/generated/a_clean_transparent_background_character_illustrat_3_batch_3.png",
+      "copied_path": "D:/Code/python/ADHDreader/assets/characters/sprites/03_elena_klein_moon_phase_student.png",
+      "suspected_fake_transparency": true
+    },
+    {
+      "character_no": "04",
+      "character_id": "miyazawa_kotone",
+      "character_name": "Miyazawa Kotone",
+      "character_name_cn": "宫泽琴音",
+      "purpose": "character_sprite",
+      "source_path": "D:\\Code\\python\\ADHDreader\\73923813-9ee7-432b-88a4-4547db134b85.png",
+      "documented_source_path": "/mnt/data/ghostwriter_images/generated/a_single_full_body_anime_style_character_illustrat_4_batch_4.png",
+      "copied_path": "D:/Code/python/ADHDreader/assets/characters/sprites/04_miyazawa_kotone_archive_helper.png",
+      "suspected_fake_transparency": true
+    },
+    {
+      "character_no": "05",
+      "character_id": "clara_meyer",
+      "character_name": "Clara Meyer",
+      "character_name_cn": "Clara Meyer",
+      "purpose": "character_sprite",
+      "source_path": "D:\\Code\\python\\ADHDreader\\dbf808d1-bebb-4b3a-8d09-2cab83df46ee.png",
+      "documented_source_path": "/mnt/data/ghostwriter_images/generated/a_clean_transparent_background_character_illustrat_1_batch_1.png",
+      "copied_path": "D:/Code/python/ADHDreader/assets/characters/sprites/05_clara_meyer_exchange_student.png",
+      "suspected_fake_transparency": true
+    },
+    {
+      "character_no": "06",
+      "character_id": "helena_morris",
+      "character_name": "Helena Morris",
+      "character_name_cn": "Helena Morris",
+      "purpose": "character_sprite",
+      "source_path": "D:\\Code\\python\\ADHDreader\\58ca9690-d810-42ae-9a17-c310ad506163.png",
+      "documented_source_path": "/mnt/data/ghostwriter_images/generated/full_body_character_illustration_on_a_transparent_2_batch_2.png",
+      "copied_path": "D:/Code/python/ADHDreader/assets/characters/sprites/06_helena_morris_chapel_archivist.png",
+      "suspected_fake_transparency": true
+    },
+    {
+      "character_no": "07",
+      "character_id": "anna_kohler",
+      "character_name": "Anna Köhler",
+      "character_name_cn": "Anna Köhler",
+      "purpose": "character_sprite",
+      "source_path": "D:\\Code\\python\\ADHDreader\\5bd85f9b-e312-4ae1-aaeb-7fde54ec32f4.png",
+      "documented_source_path": "/mnt/data/ghostwriter_images/generated/full_body_character_illustration_on_a_transparent_3_batch_3.png",
+      "copied_path": "D:/Code/python/ADHDreader/assets/characters/sprites/07_anna_kohler_literature_assistant.png",
+      "suspected_fake_transparency": true
+    },
+    {
+      "character_no": "08",
+      "character_id": "iris_keller",
+      "character_name": "Iris Keller",
+      "character_name_cn": "Iris Keller",
+      "purpose": "character_sprite",
+      "source_path": "D:\\Code\\python\\ADHDreader\\f17bb3d1-e949-418f-a25b-931c33d179a8.png",
+      "documented_source_path": "/mnt/data/ghostwriter_images/generated/full_body_character_illustration_on_a_transparent_4_batch_4.png",
+      "copied_path": "D:/Code/python/ADHDreader/assets/characters/sprites/08_iris_keller_evening_practice.png",
+      "suspected_fake_transparency": true
+    }
+  ],
+  "missing_sources": [],
+  "suspected_fake_transparency": [
+    {
+      "character_no": "01",
+      "character_name": "Morita Rina",
+      "file": "D:/Code/python/ADHDreader/assets/characters/sprites/01_morita_rina_bookstore_student.png",
+      "reason": "No alpha channel detected and the background contains light neutral checkerboard-like colors."
+    },
+    {
+      "character_no": "02",
+      "character_name": "Enomoto Chihiro",
+      "file": "D:/Code/python/ADHDreader/assets/characters/sprites/02_enomoto_chihiro_practical_magic.png",
+      "reason": "No alpha channel detected and the background contains light neutral checkerboard-like colors."
+    },
+    {
+      "character_no": "03",
+      "character_name": "Elena Klein",
+      "file": "D:/Code/python/ADHDreader/assets/characters/sprites/03_elena_klein_moon_phase_student.png",
+      "reason": "No alpha channel detected and the background contains light neutral checkerboard-like colors."
+    },
+    {
+      "character_no": "04",
+      "character_name": "Miyazawa Kotone",
+      "file": "D:/Code/python/ADHDreader/assets/characters/sprites/04_miyazawa_kotone_archive_helper.png",
+      "reason": "No alpha channel detected and the background contains light neutral checkerboard-like colors."
+    },
+    {
+      "character_no": "05",
+      "character_name": "Clara Meyer",
+      "file": "D:/Code/python/ADHDreader/assets/characters/sprites/05_clara_meyer_exchange_student.png",
+      "reason": "No alpha channel detected and the background contains light neutral checkerboard-like colors."
+    },
+    {
+      "character_no": "06",
+      "character_name": "Helena Morris",
+      "file": "D:/Code/python/ADHDreader/assets/characters/sprites/06_helena_morris_chapel_archivist.png",
+      "reason": "No alpha channel detected and the background contains light neutral checkerboard-like colors."
+    },
+    {
+      "character_no": "07",
+      "character_name": "Anna Köhler",
+      "file": "D:/Code/python/ADHDreader/assets/characters/sprites/07_anna_kohler_literature_assistant.png",
+      "reason": "No alpha channel detected and the background contains light neutral checkerboard-like colors."
+    },
+    {
+      "character_no": "08",
+      "character_name": "Iris Keller",
+      "file": "D:/Code/python/ADHDreader/assets/characters/sprites/08_iris_keller_evening_practice.png",
+      "reason": "No alpha channel detected and the background contains light neutral checkerboard-like colors."
+    }
+  ],
+  "unused_png_files_in_root": []
+}

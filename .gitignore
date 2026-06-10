@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# pytest
+.pytest_cache/
+
+# Project specific — sensitive / generated data
+config/llm_config.json
+data/database.sqlite
+data/app.log
+data/books/
+data/scripts/
+
+# Raw source images (processed versions are in assets/)
+*.png
+!assets/**/*.png
+
+# Large / copyrighted sample books (only sample_book.txt is original)
+samples/*.epub
+samples/孔飞力*.txt
+
+# OS
+Thumbs.db
+.DS_Store

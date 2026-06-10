@@ -1,0 +1,42 @@
+[
+  {
+    "id": "classroom",
+    "name": "上课模式",
+    "description": "把整本书包装成一门课的阅读材料，角色像老师、助教或同学一样带读。",
+    "default_background_candidates": ["classroom_day", "classroom_evening"],
+    "default_character_candidates": ["anna_kohler", "morita_rina", "helena_morris"],
+    "interlude_style": "像老师或助教一样自然引导，但不要说教。"
+  },
+  {
+    "id": "reading_club",
+    "name": "读书会模式",
+    "description": "角色像读书会成员一样围绕一本书进行阅读，章节间可有少量讨论。",
+    "default_background_candidates": ["library_day", "study_room_day"],
+    "default_character_candidates": ["morita_rina", "clara_meyer", "anna_kohler"],
+    "interlude_style": "像普通读书会成员一样轻声讨论，不要过度解释。"
+  },
+  {
+    "id": "library_companion",
+    "name": "图书馆陪读模式",
+    "description": "角色像图书馆里的陪读者或书店打工学生，安静地陪用户读书。",
+    "default_background_candidates": ["library_day", "study_room_day"],
+    "default_character_candidates": ["morita_rina", "miyazawa_kotone", "anna_kohler"],
+    "interlude_style": "插入台词更少、更轻，不频繁打断正文。"
+  },
+  {
+    "id": "dorm_night_reading",
+    "name": "宿舍夜读模式",
+    "description": "氛围更安静、夜晚、私密，适合小说、文学和随笔。",
+    "default_background_candidates": ["dorm_night"],
+    "default_character_candidates": ["iris_keller", "clara_meyer", "elena_klein"],
+    "interlude_style": "章节间做很短的陪读式过渡。"
+  },
+  {
+    "id": "free_mode",
+    "name": "自由陪读模式",
+    "description": "根据文本内容选择背景和角色，不额外强化课堂或读书会设定。",
+    "default_background_candidates": ["library_day", "classroom_day", "dorm_night"],
+    "default_character_candidates": ["morita_rina", "elena_klein", "iris_keller"],
+    "interlude_style": "只保留自然的陪读提示和演出标签。"
+  }
+]

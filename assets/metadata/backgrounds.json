@@ -1,0 +1,79 @@
+[
+  {
+    "id": "library_day",
+    "name": "白天图书馆",
+    "path": "assets/backgrounds/library_day.png",
+    "source_path": "",
+    "tags": [
+      "图书馆",
+      "书",
+      "借阅",
+      "资料",
+      "白天",
+      "安静"
+    ]
+  },
+  {
+    "id": "classroom_day",
+    "name": "白天教室",
+    "path": "assets/backgrounds/classroom_day.png",
+    "source_path": "",
+    "tags": [
+      "教室",
+      "黑板",
+      "上课",
+      "课堂",
+      "白天"
+    ]
+  },
+  {
+    "id": "classroom_evening",
+    "name": "傍晚教室",
+    "path": "assets/backgrounds/classroom_evening.png",
+    "source_path": "",
+    "tags": [
+      "教室",
+      "傍晚",
+      "窗",
+      "安静"
+    ]
+  },
+  {
+    "id": "dorm_night",
+    "name": "宿舍夜读",
+    "path": "assets/backgrounds/dorm_night.png",
+    "source_path": "",
+    "tags": [
+      "宿舍",
+      "夜晚",
+      "阅读",
+      "私密",
+      "安静"
+    ]
+  },
+  {
+    "id": "study_room_day",
+    "name": "自习室",
+    "path": "assets/backgrounds/study_room_day.png",
+    "source_path": "",
+    "tags": [
+      "自习室",
+      "书桌",
+      "白天",
+      "资料"
+    ]
+  },
+  {
+    "id": "seminar_room_day",
+    "name": "研讨室",
+    "path": "assets/backgrounds/seminar_room_day.png",
+    "source_path": "",
+    "tags": [
+      "研讨室",
+      "讨论",
+      "书桌",
+      "白天",
+      "安静"
+    ]
+  }
+]

@@ -1,0 +1,183 @@
+QMainWindow, QDialog, QWizard, QWizardPage {
+  background: #1f2430;
+  color: #f4efe7;
+  font-size: 14px;
+}
+
+/* ── wizard page labels must be readable on dark bg ── */
+QWizardPage QLabel {
+  color: #f4efe7;
+  background: transparent;
+}
+QWizardPage QLabel[wizardTitle="true"] {
+  font-size: 18px;
+  font-weight: 700;
+  color: #faf6f0;
+}
+
+QWidget#Sidebar {
+  background: #1f2430;
+}
+
+QWidget#Overlay {
+  background: transparent;
+}
+
+QLabel {
+  background: transparent;
+  color: #f4efe7;
+  font-size: 14px;
+}
+
+QPushButton {
+  background: #7c5f3f;
+  color: #fffaf2;
+  border: 1px solid #b58a58;
+  border-radius: 6px;
+  padding: 7px 12px;
+}
+
+QPushButton:hover {
+  background: #936f47;
+}
+
+QPushButton#ChapterJumpBtn {
+  background: rgba(60, 50, 40, 180);
+  border: 1px solid rgba(180, 140, 90, 100);
+  font-size: 12px;
+  padding: 2px 8px;
+}
+
+QPushButton#ChapterJumpBtn:hover {
+  background: rgba(100, 80, 60, 200);
+}
+
+QPushButton#ChapterInfoBtn {
+  background: rgba(60, 50, 40, 180);
+  border: 1px solid rgba(180, 140, 90, 100);
+  font-size: 12px;
+  padding: 2px 8px;
+}
+
+QPushButton#ChapterInfoBtn:hover {
+  background: rgba(100, 80, 60, 200);
+}
+
+QPushButton#ChatSendBtn {
+  background: #8b6b4a;
+  border: 1px solid #b58a58;
+  border-radius: 0 6px 6px 0;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+QPushButton#ChatSendBtn:hover {
+  background: #a07d58;
+}
+
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox, QListWidget {
+  background: #111722;
+  color: #f4efe7;
+  border: 1px solid #3a4658;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+QLineEdit#ChatInput {
+  background: #1a1f2e;
+  color: #faf6f0;
+  border: 1px solid #5a7080;
+  border-radius: 6px 0 0 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+QLineEdit#ChatInput:focus {
+  border: 1px solid #b58a58;
+}
+
+QLabel#TitleLabel {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+QLabel#ChapterLabel {
+  background: rgba(18, 18, 24, 170);
+  color: #f4efe7;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 4px;
+}
+
+QLabel#MoodLabel {
+  background: rgba(18, 18, 24, 170);
+  color: #c9a87c;
+  font-size: 13px;
+  padding: 2px 10px;
+  border-radius: 4px;
+}
+
+QFrame#TextBox {
+  background: rgba(12, 12, 18, 220);
+  border: 1px solid rgba(255, 255, 255, 70);
+  border-radius: 8px;
+}
+
+QFrame#TextBox QLabel {
+  background: transparent;
+  color: #f4efe7;
+}
+
+QLabel#SpeakerLabel {
+  font-size: 16px;
+  font-weight: 600;
+  color: #d4b896;
+  padding: 2px 0;
+}
+
+QLabel#TextLabel {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #faf6f0;
+}
+
+/* ── chapter info side panel ── */
+QFrame#ChapterInfoPanel {
+  background: rgba(16, 18, 26, 230);
+  border: 1px solid rgba(180, 140, 90, 80);
+  border-radius: 8px;
+  margin-left: 6px;
+  padding: 10px;
+}
+
+QLabel#ChapterInfoTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #d4b896;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(180, 140, 90, 60);
+}
+
+QLabel#ChapterInfoSummary {
+  font-size: 13px;
+  color: #c8c0b8;
+  padding-top: 6px;
+  line-height: 1.5;
+}
+
+/* ── chat ── */
+QFrame#ChatFrame {
+  background: transparent;
+  border-top: 1px solid rgba(255, 255, 255, 40);
+  margin-top: 4px;
+}
+
+QLabel#ChatResponse {
+  background: rgba(20, 22, 30, 200);
+  color: #e8dcc8;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(180, 140, 90, 50);
+}

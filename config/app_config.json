@@ -1,0 +1,6 @@
+{
+  "database_path": "data/database.sqlite",
+  "default_scenario": "reading_club",
+  "llm_config_path": "config/llm_config.json",
+  "typing_interval_ms": 28
+}

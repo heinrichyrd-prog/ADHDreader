@@ -1,0 +1,90 @@
+[
+  {
+    "id": "morita_rina",
+    "character_no": "01",
+    "display_name_cn": "森田理奈",
+    "display_name_en_or_romaji": "Morita Rina",
+    "role": "戴眼镜的书店打工学生",
+    "appearance_summary": "深棕色长发，细框眼镜，米色衬衫配草绿色针织开衫和深色长裙，常抱着旧书。",
+    "personality_summary": "温和认真，不张扬但可靠，熟悉旧教材、书目版本和校内传闻。",
+    "daily_life_summary": "在白橡旧书店打工，常帮同学查资料，也会整理二手教材和旧版书籍。",
+    "sprite_path": "assets/characters/sprites/01_morita_rina_bookstore_student.png"
+  },
+  {
+    "id": "enomoto_chihiro",
+    "character_no": "02",
+    "display_name_cn": "榎本千寻",
+    "display_name_en_or_romaji": "Enomoto Chihiro",
+    "role": "擅长基础咒式的安静学生",
+    "appearance_summary": "栗棕色中长发，琥珀色眼睛，白色立领衬衫、酒红长裙和黑色长外套。",
+    "personality_summary": "看起来严肃，其实只是习惯先想清楚再开口，偏爱稳定实用的小咒式。",
+    "daily_life_summary": "常处理修补旧灯、整理书签和讲义排序这类校园日常魔法工作。",
+    "sprite_path": "assets/characters/sprites/02_enomoto_chihiro_practical_magic.png"
+  },
+  {
+    "id": "elena_klein",
+    "character_no": "03",
+    "display_name_cn": "Elena Klein",
+    "display_name_en_or_romaji": "Elena Klein",
+    "role": "性格冷静的月相课学生",
+    "appearance_summary": "银白短发、浅蓝眼睛，白色高领衫搭配深蓝长外套、黑色短裙和长靴。",
+    "personality_summary": "清冷整洁，不主动凑热闹，但回答问题时很耐心。",
+    "daily_life_summary": "每周去天文塔记录月相，也会帮老师校对历法表，常在夜晚靠窗读书。",
+    "sprite_path": "assets/characters/sprites/03_elena_klein_moon_phase_student.png"
+  },
+  {
+    "id": "miyazawa_kotone",
+    "character_no": "04",
+    "display_name_cn": "宫泽琴音",
+    "display_name_en_or_romaji": "Miyazawa Kotone",
+    "role": "哥特学院风的旧档案管理员助手",
+    "appearance_summary": "很长的黑发带紫调，红紫色眼睛，深色外套、白色高领衬衫、蝴蝶结和长裙，背着棕色书包。",
+    "personality_summary": "外表有距离感，实际只是慢热，擅长在安静场所处理档案与资料。",
+    "daily_life_summary": "负责旧档案室的借阅记录、校报剪报和毕业论文归档编号。",
+    "sprite_path": "assets/characters/sprites/04_miyazawa_kotone_archive_helper.png"
+  },
+  {
+    "id": "clara_meyer",
+    "character_no": "05",
+    "display_name_cn": "Clara Meyer",
+    "display_name_en_or_romaji": "Clara Meyer",
+    "role": "金发的交换生",
+    "appearance_summary": "柔软金色短卷发，淡红眼睛，白色高领上衣、小斗篷、深紫长裙和黑色短靴。",
+    "personality_summary": "开朗但不吵闹，常用轻松语气化解尴尬。",
+    "daily_life_summary": "来自交流项目，喜欢甜点、旧地图和夜间散步，也常组织宿舍茶会。",
+    "sprite_path": "assets/characters/sprites/05_clara_meyer_exchange_student.png"
+  },
+  {
+    "id": "helena_morris",
+    "character_no": "06",
+    "display_name_cn": "Helena Morris",
+    "display_name_en_or_romaji": "Helena Morris",
+    "role": "修女风格的礼拜堂档案员",
+    "appearance_summary": "深蓝短发，细框眼镜，深蓝修女风长裙、白色领口、深色外套和手套。",
+    "personality_summary": "冷静负责，很可靠，做事有条理但不严厉。",
+    "daily_life_summary": "整理礼拜堂旧唱诗本、仪式记录和捐赠书籍，也会开放安静小房间供学生自习。",
+    "sprite_path": "assets/characters/sprites/06_helena_morris_chapel_archivist.png"
+  },
+  {
+    "id": "anna_kohler",
+    "character_no": "07",
+    "display_name_cn": "Anna Köhler",
+    "display_name_en_or_romaji": "Anna Köhler",
+    "role": "文献学方向的研究生助教",
+    "appearance_summary": "灰棕色长发，圆形眼镜，白衬衫、黑色外套和长裙，常带皮质书包与旧书。",
+    "personality_summary": "说话慢，先听完再给出具体建议，对引用格式和借阅记录很认真。",
+    "daily_life_summary": "在图书馆和旧档案室之间往返，协助教授整理校史资料，也会提供书籍修复建议。",
+    "sprite_path": "assets/characters/sprites/07_anna_kohler_literature_assistant.png"
+  },
+  {
+    "id": "iris_keller",
+    "character_no": "08",
+    "display_name_cn": "Iris Keller",
+    "display_name_en_or_romaji": "Iris Keller",
+    "role": "夜间实践课学生助理",
+    "appearance_summary": "银灰长发、紫蓝色眼睛，黑色与深青色相间长外套、短裙、长靴和宝石饰品。",
+    "personality_summary": "看起来疏离，实际很照顾新生，偏爱安静的夜晚。",
+    "daily_life_summary": "协助维护夜间实践场地，记录异常情况并提醒学生归位练习器材。",
+    "sprite_path": "assets/characters/sprites/08_iris_keller_evening_practice.png"
+  }
+]
